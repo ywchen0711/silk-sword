@@ -1,0 +1,4 @@
+art/raw/
+art/test/
+__pycache__/
+*.log
